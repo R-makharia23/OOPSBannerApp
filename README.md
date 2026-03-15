@@ -1,0 +1,1 @@
+OOPS Banner App is a simple Java program that prints "OOPS" to the console. It can later be extended to display OOPS in a banner format using spaces and *.
